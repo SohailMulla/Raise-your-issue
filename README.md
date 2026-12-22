@@ -1,12 +1,6 @@
-<div align="center">
-  <img src="assets/banner.png" alt="Raise Your Issue" width="100%" />
-</div>
-
 # Raise Your Issue
 
 A campus complaint board. A student posts a problem with a photo, tags the faculty member responsible, and everyone can see it being discussed until it is fixed.
-
-![Sign in to Raise Your Issue](assets/screenshot.png)
 
 ## What it does
 
